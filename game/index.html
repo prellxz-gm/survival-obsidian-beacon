@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Obsidian Shore — Survive the Volcano</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #0d0908; }
+  body { display: flex; flex-direction: column; align-items: center; font-family: sans-serif; }
+  #wrap { margin-top: 12px; }
+  canvas { display: block; width: 1280px; height: 720px; background: #191411; }
+  #help { color: #c8b898; font-size: 14px; margin: 10px 0 20px; text-align: center; line-height: 1.6; }
+  #help b { color: #ffb03a; }
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="game" width="1280" height="720"></canvas></div>
+<div id="help">
+  <b>WASD</b> move &nbsp;·&nbsp; <b>Shift</b> sprint &nbsp;·&nbsp; <b>E</b> gather &nbsp;·&nbsp; <b>Click / Space</b> attack &nbsp;·&nbsp; <b>1–7</b> craft &nbsp;·&nbsp; <b>C</b> craft menu &nbsp;·&nbsp; <b>F</b> light the beacon &nbsp;·&nbsp; <b>H</b> help &nbsp;·&nbsp; <b>R</b> restart<br>
+  Gather by day. Survive ashfall at dusk and ember bats at night. Light the beacon at the dawn of Day 5 — before the volcano erupts.
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
